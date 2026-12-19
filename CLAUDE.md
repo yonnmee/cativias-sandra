@@ -8,7 +8,8 @@ Responde siempre en español, con explicaciones cortas y sin tecnicismos.
 
 - Todo el sitio vive en `pedir/`. No muevas ni crees archivos del sitio fuera de esa carpeta.
 - Nombres de archivo siempre en minúsculas.
-- **Nada llega a `main` sin confirmación explícita de la persona.** Cada cambio en `main` se publica solo en https://cativias-sandra.vercel.app. Trabaja en una rama, explica qué cambió y pregunta antes de fusionar.
+- **Redeploy automático.** Cuando la persona pide un cambio, pruébalo, súbelo a `main` y publícalo sin pedir confirmación. Cada cambio en `main` de este repositorio se publica solo en https://cativias-sandra.vercel.app. Sube solo lo que se pidió y comprueba después la página en vivo.
+- El mismo sitio está en el repositorio `yonnmee/sandra-pedidos`: sube allí también los cambios de `pedir/` para que los dos queden iguales.
 - No cambies precios, textos, horario ni teléfono si no te lo piden.
 - En cambios de diseño, no toques la lógica de `pedir/app.js`.
 
@@ -29,10 +30,11 @@ Responde siempre en español, con explicaciones cortas y sin tecnicismos.
 
 Premium, minimalista, cálido, al estilo de una app de iPhone.
 
-- Paleta: Ivory `#FCF9F2`, Cream `#F2EFE7`, Sand `#EDE6D5`, Golden Amber `#BE8B21`, Soft Gold `#C79D45`, Antique Gold `#8F7B2F`, Olive Green `#5C6635`, Deep Olive `#465B36`, Dark Text `#1F211A`.
-- Cristal (desenfoque 20–24 px, saturación 150–170 %) en encabezado, pestañas, barra inferior y ventanas. Superficies ivory y cream en tarjetas y formularios.
+- Paleta (variables en `:root`): encabezado y pie `#B84327`, botones principales `#D94826` con texto `#FFFFFF`, acento verde `#2F6F4E` (abierto, WhatsApp, checks, precios), cerrado `#C94A38`, fondo `#FBF6EE`, tarjetas `#FFFFFF`, campos `#F4ECE1` con borde `#E2D5C3`, texto `#2B211B`, texto secundario `#6E5D52`.
+- No uses los colores anteriores (oliva, mostaza, dorado).
+- Cristal (desenfoque 20–24 px, saturación 150–170 %) en pestañas, barra inferior, ventanas y botones del encabezado. Encabezado de color liso; tarjetas blancas y campos crema.
 - Bordes redondeados de 20–28 px y transiciones de 250–350 ms.
-- Contraste mínimo de 4.5:1 en textos pequeños: texto oscuro sobre botones dorados y blanco sobre el dorado oscurecido del encabezado.
+- Contraste mínimo de 4.5:1 en textos pequeños: texto blanco sobre el encabezado (nunca `#6E5D52` ahí) y texto oscuro sobre fondos claros. Excepción elegida por la persona: blanco sobre `#D94826` queda en 4.3:1; mantén ese texto en negrita.
 
 ## Antes de dar un cambio por terminado
 
